@@ -1,7 +1,7 @@
 # Changes made to the [SVE01 schema](https://github.com/SomeoneElseOSM/SomeoneElse-vector-extract/blob/main/resources/README_sve01.md).  
 See also the [changelog](https://github.com/SomeoneElseOSM/SomeoneElse-vector-extract/blob/main/changelog.md) for the scripts here.
 
-## As yet unreleased
+## 04/12/2026
 Following the "approval" of https://wiki.openstreetmap.org/wiki/Proposal:Highway_crossing_cleanup , try and detect crossings where highway=crossing is not used.
 The requires checking against `barrier` as "odd" values are sometimes added to `barrier=kerb` nodes.
 
