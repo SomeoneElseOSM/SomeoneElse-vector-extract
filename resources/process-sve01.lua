@@ -938,6 +938,21 @@ function rf_2( relationt )
       end
 
 -- ----------------------------------------------------------------------------
+-- Suppress where people have mapped public footpaths as relations
+-- ----------------------------------------------------------------------------
+      if ((( relationt.designation == "public_footpath"           )   or
+           ( relationt.designation == "public_bridleway"          )   or
+           ( relationt.designation == "restricted_byway"          )   or
+           ( relationt.designation == "byway_open_to_all_traffic" )   or
+           ( relationt.designation == "carriageway"               )   or
+           ( relationt.designation == "Asserted Public Right of Way as per the Access to the Countryside (NI) Order 1983" )  or
+           ( relationt.designation == "PROW"                      ))  and
+          (  relationt.network     ~= nil                          )  and
+          (  relationt.network     ~= ""                           )) then
+         relationt.network = nil
+      end
+
+-- ----------------------------------------------------------------------------
 -- Walking networks first.
 -- We use "ref" rather than "name" on IWNs but not others.
 -- ----------------------------------------------------------------------------
