@@ -33,10 +33,11 @@ local_webserver=https://map.atownsend.org.uk
 cd /home/${local_filesystem_user}/src/SomeoneElse-vector-web-display
 sudo -u ${local_filesystem_user} git pull
 #
-# Create the svwd01, svwd08 and svwd10 styles from svwd00
+# Create the svwd01, svwd08,svwd10 and svwd13 styles from svwd00
 lua /home/${local_filesystem_user}/src/SomeoneElse-vector-web-display/svwd_process_style.lua /home/${local_filesystem_user}/src/SomeoneElse-vector-web-display/resources/svwd00_style.json /home/${local_filesystem_user}/src/SomeoneElse-vector-web-display/resources/svwd01_style.json svwd01
 lua /home/${local_filesystem_user}/src/SomeoneElse-vector-web-display/svwd_process_style.lua /home/${local_filesystem_user}/src/SomeoneElse-vector-web-display/resources/svwd00_style.json /home/${local_filesystem_user}/src/SomeoneElse-vector-web-display/resources/svwd08_style.json svwd08
 lua /home/${local_filesystem_user}/src/SomeoneElse-vector-web-display/svwd_process_style.lua /home/${local_filesystem_user}/src/SomeoneElse-vector-web-display/resources/svwd00_style.json /home/${local_filesystem_user}/src/SomeoneElse-vector-web-display/resources/svwd10_style.json svwd10
+lua /home/${local_filesystem_user}/src/SomeoneElse-vector-web-display/svwd_process_style.lua /home/${local_filesystem_user}/src/SomeoneElse-vector-web-display/resources/svwd00_style.json /home/${local_filesystem_user}/src/SomeoneElse-vector-web-display/resources/svwd13_style.json svwd13
 
 #
 # Create the svwd01cy style for Welsh from svwd01
@@ -103,6 +104,10 @@ sudo /home/${local_filesystem_user}/src/SomeoneElse-vector-web-display/svwd_into
 # Load the svwd10 style into apache
 #
 sudo /home/${local_filesystem_user}/src/SomeoneElse-vector-web-display/svwd_into_apache.sh sve01 svwd10 ${local_webserver} /home/${local_filesystem_user}/src/SomeoneElse-vector-web-display/resources/svwd01_spec.json /home/${local_filesystem_user}/src/SomeoneElse-vector-web-display/resources/svwd01_metadata.json /home/${local_filesystem_user}/src/tilemaker/server/static/fonts /home/${local_filesystem_user}/src/SomeoneElse-vector-web-display/resources/svwd10_style.json /home/${local_filesystem_user}/src/SomeoneElse-vector-web-display/resources/svwd01_index_nodebug_langswitch_geocode.html svwd01sprite /home/${local_filesystem_user}/src/SomeoneElse-vector-web-display/resources
+#
+# Load the svwd13 style into apache
+#
+sudo /home/${local_filesystem_user}/src/SomeoneElse-vector-web-display/svwd_into_apache.sh sve01 svwd13 ${local_webserver} /home/${local_filesystem_user}/src/SomeoneElse-vector-web-display/resources/svwd01_spec.json /home/${local_filesystem_user}/src/SomeoneElse-vector-web-display/resources/svwd01_metadata.json /home/${local_filesystem_user}/src/tilemaker/server/static/fonts /home/${local_filesystem_user}/src/SomeoneElse-vector-web-display/resources/svwd13_style.json /home/${local_filesystem_user}/src/SomeoneElse-vector-web-display/resources/svwd01_index_nodebug_langswitch_geocode.html svwd01sprite /home/${local_filesystem_user}/src/SomeoneElse-vector-web-display/resources
 #
 #
 # Update the documentation
