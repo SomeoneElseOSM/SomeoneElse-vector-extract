@@ -1413,6 +1413,7 @@ function update_table( passedt )
     passedt.leaf_type = Find("leaf_type")
     passedt.leisure = Find("leisure")
     passedt.level = Find("level")
+    passedt.lit = Find("lit")
     passedt.loc_ref = Find("loc_ref")
     passedt.local_ref = Find("local_ref")
     passedt.locality = Find("locality")
@@ -2169,6 +2170,14 @@ function append_edge_etc( passedt )
         ( passedt.oneway ~= ""  ))  then
         Attribute( "oneway", passedt.oneway )
     end
+
+-- ----------------------------------------------------------------------------
+-- Store whether highways are lit
+-- ----------------------------------------------------------------------------
+    AttributeBoolean( "lit", (( passedt.lit ~= nil       ) and
+                              ( passedt.lit ~= ""        ) and
+                              ( passedt.lit ~= "no"      ) and
+                              ( passedt.lit ~= "disused" )))
 end -- append_edge_etc( passedt )
 
 

@@ -1,6 +1,9 @@
 # Changes made to the scripts at the top level of [this repository](https://github.com/SomeoneElseOSM/SomeoneElse-vector-extract/blob/main/README.md).  
 See also the [changelog](https://github.com/SomeoneElseOSM/SomeoneElse-vector-extract/blob/main/resources/changelog_sve01.md) for the schema.
 
+## 08/12/2026
+The "update_vector.sh" script now creates the "svwd13" style as well (only show lit roads).
+
 ## 11/10/2026
 Helper scripts now copy local maplibre-gl-geocoder code too.
 
