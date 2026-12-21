@@ -2174,10 +2174,17 @@ function append_edge_etc( passedt )
 -- ----------------------------------------------------------------------------
 -- Store whether highways are lit
 -- ----------------------------------------------------------------------------
-    AttributeBoolean( "lit", (( passedt.lit ~= nil       ) and
-                              ( passedt.lit ~= ""        ) and
-                              ( passedt.lit ~= "no"      ) and
-                              ( passedt.lit ~= "disused" )))
+    if (( passedt.lit == "no"      ) or
+        ( passedt.lit == "disused" )) then
+        Attribute( "lit", "no" )
+    else
+        if (( passedt.lit == nil ) or
+            ( passedt.lit == ""  )) then
+            Attribute( "lit", "unknown" )
+        else
+            Attribute( "lit", "yes" )
+        end
+    end
 end -- append_edge_etc( passedt )
 
 
