@@ -251,6 +251,10 @@ The value of any OSM `oneway` tag - typically `yes` or `-1`.
 
 The value of `operator` is written out for LDPs.
 
+### lit
+
+This is a boolean value that is set to `true` if the "lit" tag is non-nil, non-blank and not a negative value such as "no".
+
 ## "waterway"
 
 This is for linear waterways.
