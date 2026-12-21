@@ -1,6 +1,9 @@
 # Changes made to the scripts at the top level of [this repository](https://github.com/SomeoneElseOSM/SomeoneElse-vector-extract/blob/main/README.md).  
 See also the [changelog](https://github.com/SomeoneElseOSM/SomeoneElse-vector-extract/blob/main/resources/changelog_sve01.md) for the schema.
 
+## 21/12/2026
+The "update_vector.sh" et al scripts now create the "svwd14" style as well (only show roads whose lit status is not known).
+
 ## 08/12/2026
 The "update_vector.sh" script now creates the "svwd13" style as well (only show lit roads).
 
