@@ -253,7 +253,7 @@ The value of `operator` is written out for LDPs.
 
 ### lit
 
-This is a boolean value that is set to `true` if the "lit" tag is non-nil, non-blank and not a negative value such as "no".
+This is a tristate value ("yes", "no", "unknown") depending on whether we do not know that a highway is lit (untagged or nil or blank), that we know that it is not lit (a negative value such as "no"). or that it is lit (non-negative values).
 
 ## "waterway"
 
