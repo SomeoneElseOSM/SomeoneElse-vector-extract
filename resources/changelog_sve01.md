@@ -1,6 +1,9 @@
 # Changes made to the [SVE01 schema](https://github.com/SomeoneElseOSM/SomeoneElse-vector-extract/blob/main/resources/README_sve01.md).  
 See also the [changelog](https://github.com/SomeoneElseOSM/SomeoneElse-vector-extract/blob/main/changelog.md) for the scripts here.
 
+## As yet unreleased
+More `man_made=kiln` with a `historic` tag are now detected as historic kilns.
+
 ## 08/12/2026
 `barrier` checked when looking at more "potential crossing things".  The data is invalid; likely not a crossing.
 Remove `highway` tag from bus stations to avoid them just being processed as bus stops.
