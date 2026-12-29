@@ -3,6 +3,7 @@ See also the [changelog](https://github.com/SomeoneElseOSM/SomeoneElse-vector-ex
 
 ## As yet unreleased
 More `man_made=kiln` with a `historic` tag are now detected as historic kilns.
+More `man_made=mine` etc. with a `historic` tag are now detected as historic mineshafts.
 
 ## 08/12/2026
 `barrier` checked when looking at more "potential crossing things".  The data is invalid; likely not a crossing.
