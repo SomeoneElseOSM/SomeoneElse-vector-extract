@@ -1,7 +1,7 @@
 # Changes made to the [SVE01 schema](https://github.com/SomeoneElseOSM/SomeoneElse-vector-extract/blob/main/resources/README_sve01.md).  
 See also the [changelog](https://github.com/SomeoneElseOSM/SomeoneElse-vector-extract/blob/main/changelog.md) for the scripts here.
 
-## As yet unreleased
+## 30/12/2026
 More `man_made=kiln` with a `historic` tag are now detected as historic kilns.
 More `man_made=mine` etc. with a `historic` tag are now detected as historic mineshafts.
 Detect more historic windmills and watermills as such.
