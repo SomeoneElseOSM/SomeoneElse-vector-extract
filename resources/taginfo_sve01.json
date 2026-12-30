@@ -1,7 +1,7 @@
 {
   "data_format": 1,
   "data_url": "https://raw.githubusercontent.com/SomeoneElseOSM/SomeoneElse-vector-extract/master/resources/taginfo_sve01.json",
-  "data_updated": "20261028T115904",
+  "data_updated": "20261230T175601Z",
   "project": {
     "name": "SomeoneElse: SVE01 Rural pedestrian vector schema",
     "description": "This vector map style is designed for England and Wales-based rural pedestrians",
@@ -15,6 +15,7 @@
     { "key": "abandoned:amenity", "description": "Obscure tagging used for former pubs and telephones" },
     { "key": "abandoned:amenity", "value": "pub", "description": "Obscure tagging used for former pubs" },
     { "key": "abandoned:amenity", "value": "telephone", "description": "Obscure tagging used for former telephones" },
+    { "key": "abandoned:man_made", "description": "Detect disused man_made features" },
     { "key": "abandoned:public_transport", "description": "Detect disused public_transport features" },
     { "key": "abandoned:railway", "description": "Detect former railway stations" },
     { "key": "abandoned:railway", "value": "halt", "description": "Treat former railway stations as historic items" },
