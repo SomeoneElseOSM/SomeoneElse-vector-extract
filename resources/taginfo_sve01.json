@@ -1,7 +1,7 @@
 {
   "data_format": 1,
   "data_url": "https://raw.githubusercontent.com/SomeoneElseOSM/SomeoneElse-vector-extract/master/resources/taginfo_sve01.json",
-  "data_updated": "20261230T175602Z",
+  "data_updated": "20261230T175604Z",
   "project": {
     "name": "SomeoneElse: SVE01 Rural pedestrian vector schema",
     "description": "This vector map style is designed for England and Wales-based rural pedestrians",
@@ -335,7 +335,6 @@
     { "key": "amenity", "value": "public_building", "description": "Synonym for office=nonspecific" },
     { "key": "amenity", "value": "reception_desk", "description": "Extracted as reception_desk" },
     { "key": "amenity", "value": "recycling", "description": "Depending on recycling_type, either a centre or a bin" },
-    { "key": "amenity", "value": "register_office", "description": "Synonym for office=nonspecific" },
     { "key": "amenity", "value": "rental", "description": "Extracted as nonspecific shop" },
     { "key": "amenity", "value": "research_institute", "description": "Synonym for office=nonspecific" },
     { "key": "amenity", "value": "residential_home", "description": "Synonym for shop=healthnonspecific" },
@@ -2598,7 +2597,6 @@
     { "key": "natural", "value": "pass", "description": "Treated as a place=locality" },
     { "key": "natural", "value": "peak", "description": "Various natural features extracted" },
     { "key": "natural", "value": "peninsula", "description": "Treated as a synonym of natural=cape, as place=locality" },
-    { "key": "natural", "value": "plants", "description": "Synonym for leisure=garden, if no other appropriate tag." },
     { "key": "natural", "value": "point", "description": "Treated as place=locality" },
     { "key": "natural", "value": "pond", "description": "Treated as natural=water" },
     { "key": "natural", "value": "reef", "description": "Written into 'land1' or 'land2' (differently if sand) at minzoom 12; centroid for name written separately" },
