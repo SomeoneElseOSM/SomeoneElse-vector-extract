@@ -2,7 +2,8 @@
 See also the [changelog](https://github.com/SomeoneElseOSM/SomeoneElse-vector-extract/blob/main/changelog.md) for the scripts here.
 
 ## As yet unreleased
-Show `building=yes; historic=yes; name` as historic.
+Extract `building=yes; historic=yes; name` as historic.
+Extract `historic=creamery` as nonspecific historical item.
 
 ## 30/12/2026
 More `man_made=kiln` with a `historic` tag are now detected as historic kilns.

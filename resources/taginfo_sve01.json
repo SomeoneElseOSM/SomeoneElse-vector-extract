@@ -1,7 +1,7 @@
 {
   "data_format": 1,
   "data_url": "https://raw.githubusercontent.com/SomeoneElseOSM/SomeoneElse-vector-extract/master/resources/taginfo_sve01.json",
-  "data_updated": "20261230T175601Z",
+  "data_updated": "20261230T175602Z",
   "project": {
     "name": "SomeoneElse: SVE01 Rural pedestrian vector schema",
     "description": "This vector map style is designed for England and Wales-based rural pedestrians",
@@ -1784,6 +1784,7 @@
     { "key": "historic", "value": "citywalls", "description": "Extract historic city walls" },
     { "key": "historic", "value": "clochan", "description": "Extracted as nonspecific historic item" },
     { "key": "historic", "value": "country_mansion", "description": "Extracted as big house" },
+    { "key": "historic", "value": "creamery", "description": "Extracted as nonspecific historic item" },
     { "key": "historic", "value": "cross", "description": "Extracted as historic cross" },
     { "key": "historic", "value": "deserted_medieval_village", "description": "Extracted as nonspecific historic item" },
     { "key": "historic", "value": "dovecote", "description": "Extracted as its own feature; centroid for name written separately" },
