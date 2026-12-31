@@ -27,7 +27,8 @@ require "shared_lua_vector"
 local utf8 = require "utf8"
 
 -- Nodes will only be processed if one of these keys is present
-node_keys = { "abandoned:amenity", "abandoned:man_made", "abandoned:public_transport", "abandoned:railway", "addr:housenumber", "advertising", "aerialway", "aeroway", "amenity", "attraction", 
+node_keys = { "abandoned:amenity", "abandoned:man_made", "abandoned:military", "abandoned:public_transport", 
+              "abandoned:railway", "addr:housenumber", "advertising", "aerialway", "aeroway", "amenity", "attraction", 
               "barrier", "bench", "boundary", "building", "bus", 
               "canoe", "climbing", "craft", 
               "crossing", "crossing:markings", "crossing:island", "crossing_ref", "crossing:signals", "crossing:signed", 
@@ -1204,6 +1205,7 @@ function update_table( passedt )
     passedt.LPG = Find("LPG")
     passedt["abandoned:amenity"] = Find("abandoned:amenity")
     passedt["abandoned:man_made"] = Find("abandoned:man_made")
+    passedt["abandoned:military"] = Find("abandoned:military")
     passedt["abandoned:public_transport"] = Find("abandoned:public_transport")
     passedt["abandoned:railway"] = Find("abandoned:railway")
     passedt["abandoned:waterway"] = Find("abandoned:waterway")
