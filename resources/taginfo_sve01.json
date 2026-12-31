@@ -1,7 +1,7 @@
 {
   "data_format": 1,
   "data_url": "https://raw.githubusercontent.com/SomeoneElseOSM/SomeoneElse-vector-extract/master/resources/taginfo_sve01.json",
-  "data_updated": "20261230T175604Z",
+  "data_updated": "20261230T175605Z",
   "project": {
     "name": "SomeoneElse: SVE01 Rural pedestrian vector schema",
     "description": "This vector map style is designed for England and Wales-based rural pedestrians",
@@ -1863,6 +1863,7 @@
     { "key": "historic", "value": "ruins", "description": "Extracted as nonspecific historic item or value set by 'ruins'" },
     { "key": "historic", "value": "rune_stone", "description": "Extracted as rune stone; centroid for name written separately" },
     { "key": "historic", "value": "sawmill", "description": "Extracted as nonspecific historic item" },
+    { "key": "historic", "value": "school", "description": "Extracted as nonspecific historic item" },
     { "key": "historic", "value": "shelter", "description": "Extracted as nonspecific historic item" },
     { "key": "historic", "value": "ship", "description": "Extracted as historic ship; centroid for name written separately" },
     { "key": "historic", "value": "smithy", "description": "Extracted as nonspecific historic item" },
@@ -1895,7 +1896,7 @@
     { "key": "historic", "value": "windmill", "description": "Extracted as historic windmill; centroid for name written separately" },
     { "key": "historic", "value": "workhouse", "description": "Extracted as nonspecific historic item; centroid for name written separately" },
     { "key": "historic", "value": "wreck", "description": "Extracted as building and as a historic wreck; centroid for name written separately" },
-    { "key": "historic", "value": "yes", "description": "Used to detect historic mines and quarries" },
+    { "key": "historic", "value": "yes", "description": "Used to detect other historic things" },
     { "key": "historic:amenity", "description": "Former telephone boxes" },
     { "key": "historic:amenity", "value": "telephone", "description": "Former telephone boxes" },
     { "key": "historic:civilization", "description": "Used to detect forts that are archeological rather than historic." },
