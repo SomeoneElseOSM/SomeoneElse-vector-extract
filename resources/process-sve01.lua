@@ -1112,6 +1112,7 @@ function rf_2( relationt )
              (  relationt.name           ~= ""      ) and
              (( relationt["name:signed"] == "no"   )  or
               ( relationt["name:absent"] == "yes"  )  or
+              ( relationt.noname         == "yes"  )  or
               ( relationt.unsigned       == "yes"  )  or
               ( relationt.unsigned       == "name" ))) then
             relationt.name = nil
@@ -1475,6 +1476,7 @@ function update_table( passedt )
     passedt.natural = Find("natural")
     passedt.ncn_milepost = Find("ncn_milepost")
     passedt.network = Find("network")
+    passedt.noname = Find("noname")
     passedt.noncarpeted = Find("noncarpeted")
     passedt.obstacle = Find("obstacle")
     passedt.office = Find("office")
