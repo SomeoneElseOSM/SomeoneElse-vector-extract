@@ -1,7 +1,7 @@
 {
   "data_format": 1,
   "data_url": "https://raw.githubusercontent.com/SomeoneElseOSM/SomeoneElse-vector-extract/master/resources/taginfo_sve01.json",
-  "data_updated": "20261230T175612Z",
+  "data_updated": "20261230T175613Z",
   "project": {
     "name": "SomeoneElse: SVE01 Rural pedestrian vector schema",
     "description": "This vector map style is designed for England and Wales-based rural pedestrians",
@@ -918,6 +918,7 @@
     { "key": "craft", "value": "tiler", "description": "Extracted as office" },
     { "key": "craft", "value": "upholsterer", "description": "Extracted as homeware shop" },
     { "key": "craft", "value": "watchmaker", "description": "Extracted as office" },
+    { "key": "craft", "value": "welder", "description": "Extracted as office" },
     { "key": "craft", "value": "window_construction", "description": "Extracted as homeware shop" },
     { "key": "craft", "value": "winery", "description": "Extracted as shop=alcohol" },
     { "key": "craft", "value": "yes", "description": "Extracted as nonspecific shop" },
