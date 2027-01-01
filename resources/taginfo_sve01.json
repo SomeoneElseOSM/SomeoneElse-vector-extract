@@ -863,6 +863,7 @@
     { "key": "craft", "value": "clockmaker", "description": "Extracted as office" },
     { "key": "craft", "value": "coachbuilder", "description": "Extracted as car repair shop" },
     { "key": "craft", "value": "cobbler", "description": "Extracted as nonspecific shop" },
+    { "key": "craft", "value": "coffee_roaster", "description": "Extracted as nonspecific shop" },
     { "key": "craft", "value": "confectionery", "description": "Extracted as office" },
     { "key": "craft", "value": "counsellor", "description": "Extracted as nonspecific health" },
     { "key": "craft", "value": "decorator", "description": "Extracted as furniture shop" },
